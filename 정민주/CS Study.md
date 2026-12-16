@@ -1,5 +1,5 @@
 # 1주차
-HTTPS와 TLS 핸드셰이크				
+### HTTPS와 TLS 핸드셰이크				
 - 왜 HTTPS가 필요한가
 - TLS 핸드셰이크
 - 인증서와 CA
@@ -7,7 +7,7 @@ HTTPS와 TLS 핸드셰이크
 링크: https://app.notion.com/p/gongcoding/HTTPS-TLS-4315299f25db800b8f40c7f00ae444a1?source=copy_link
 
 # 2주차
-쿠키·세션·JWT, Refresh Token	
+### 쿠키·세션·JWT, Refresh Token	
 - 쿠키와 세션의 관계
 - 세션 vs JWT(상태 저장 vs 무상태)
 - JWT 구조와 서명
